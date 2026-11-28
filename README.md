@@ -1,16 +1,22 @@
-## Hi there 👋
+# Victor Mastache
 
-<!--
-**vmasta01/vmasta01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technology leader with 32+ years in the field, focused on intelligent operations — AIOps, observability, and SRE — with deep experience across hospitality and QSR.
 
-Here are some ideas to get you started:
+Most recently VP of New Business Development at Softtek, where I spent 14+ years building nearshore IT services relationships. Based in Allen, TX.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+- **Hermes** — a local multi-agent desktop runtime with its own Mission Control and memory layer. → [hermes-showcase](https://github.com/vmasta01/hermes-showcase)
+- **IQ Natura** — an AI- and robotics-augmented property improvement business. → [iq-natura-showcase](https://github.com/vmasta01/iq-natura-showcase)
+- **Value Scoreboard** — https://valuescoreboard.com
+- **Sales intelligence agent** — account intelligence and outreach for hospitality and QSR accounts.
+
+## Web properties
+
+A running index of the sites and domains I run. → [web-properties](https://github.com/vmasta01/web-properties)
+
+## Background
+
+- 32+ years in technology; 14+ years at Softtek
+- ITESM; postgraduate AI/ML studies; project management training at George Washington University
+- Certifications: ITIL, Six Sigma, product management
