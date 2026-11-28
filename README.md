@@ -20,3 +20,7 @@ A running index of the sites and domains I run. → [web-properties](https://git
 - 32+ years in technology; 14+ years at Softtek
 - ITESM; postgraduate AI/ML studies; project management training at George Washington University
 - Certifications: ITIL, Six Sigma, product management
+
+## Reach me
+
+- Email: [digital@victormastache.com](mailto:digital@victormastache.com)
