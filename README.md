@@ -23,4 +23,6 @@ A running index of the sites and domains I run. → [web-properties](https://git
 
 ## Reach me
 
+- Website: https://victormastache.com
+- LinkedIn: [linkedin.com/in/victor-mastache](https://www.linkedin.com/in/victor-mastache/)
 - Email: [digital@victormastache.com](mailto:digital@victormastache.com)
