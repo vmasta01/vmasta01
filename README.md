@@ -1,12 +1,12 @@
 # Victor Mastache
 
-Technology leader with 32+ years in the field, focused on intelligent operations — AIOps, observability, and SRE — with deep experience across hospitality and QSR.
+Technology leader with 32+ years in the field, focused on intelligent operations — AIOps, observability, and SRE — with deep experience across hospitality, Fitness and wellness, CPF, retail, and QSR.
 
 Most recently VP of New Business Development at Softtek, where I spent 14+ years building nearshore IT services relationships. Based in Allen, TX.
 
 ## What I'm building
 
-- **Hermes** — a local multi-agent desktop runtime with its own Mission Control and memory layer. → [hermes-showcase](https://github.com/vmasta01/hermes-showcase)
+- **Hermes** — a local multi-agent desktop runtime with its own Mission Control and memory layer. → [Agentic-showcase](https://github.com/vmasta01/hermes-showcase)
 - **IQ Natura** — an AI- and robotics-augmented property improvement business. → [iq-natura-showcase](https://github.com/vmasta01/iq-natura-showcase)
 - **Value Scoreboard** — a business value creation & realization framework tying strategy, technology, and AI to measurable financial outcomes. → [VaaS showcase](VALUE_SCOREBOARD_ARCHITECTURE.md)
 - **Sales intelligence agent** — account intelligence and outreach for hospitality and QSR accounts.
