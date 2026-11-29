@@ -8,7 +8,7 @@ Most recently VP of New Business Development at Softtek, where I spent 14+ years
 
 - **Hermes** — a local multi-agent desktop runtime with its own Mission Control and memory layer. → [hermes-showcase](https://github.com/vmasta01/hermes-showcase)
 - **IQ Natura** — an AI- and robotics-augmented property improvement business. → [iq-natura-showcase](https://github.com/vmasta01/iq-natura-showcase)
-- **Value Scoreboard** — a business value creation & realization framework tying strategy, technology, and AI to measurable financial outcomes. → [Website](https://valuescoreboard.com) · [Framework architecture](VALUE_SCOREBOARD_ARCHITECTURE.md)
+- **Value Scoreboard** — a business value creation & realization framework tying strategy, technology, and AI to measurable financial outcomes. → [VaaS showcase](VALUE_SCOREBOARD_ARCHITECTURE.md)
 - **Sales intelligence agent** — account intelligence and outreach for hospitality and QSR accounts.
 
 ## Web properties
